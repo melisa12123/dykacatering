@@ -27,16 +27,12 @@ h2 span{display:block;font-weight:400}
 u{text-decoration-color:var(--kuning);text-decoration-thickness:4px;text-underline-offset:4px}
 .biru{background:#eef6fd;border-radius:0 160px 0 0;margin-right:4vw}
 .pink{background:#fdf1ee;border-radius:160px 0 0 0;margin-left:4vw}
-.rel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 20px}
-.kartu{background:#fff;border-radius:6px;box-shadow:0 4px 20px #0000000f;padding:20px;scroll-snap-align:start}
-.rel .kartu{flex:0 0 min(250px,82%)}
-.rel figure.kartu{flex-basis:min(330px,85%)}
+.rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px}
+.kartu{background:#fff;border-radius:6px;box-shadow:0 4px 20px #0000000f;padding:20px;min-width:0}
 figure img{width:100%;height:220px;object-fit:cover}
 figcaption{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:var(--cokelat)}
 figcaption a{border:1px solid var(--cokelat);border-radius:4px;padding:2px 12px;color:var(--cokelat);text-decoration:none}
 .kartu b{display:inline-block;background:#fdf1ee;color:var(--cokelat);border-radius:6px;padding:4px 12px;font-size:1.3rem;margin-bottom:10px}
-.panah{display:flex;gap:10px}
-.panah button{width:36px;height:36px;border-radius:50%;border:1px solid var(--cokelat);background:none;color:var(--cokelat);font-size:1.3rem;cursor:pointer}
 .tentang{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:80px}
 .tentang h2{text-align:left;margin-bottom:14px}
 .blob{position:relative;max-width:360px;width:100%;aspect-ratio:1;margin:auto}
@@ -61,10 +57,10 @@ footer .tombol{background:var(--kuning);color:#000}
 <body>
 <header><nav><a href="/"><img class="logo" src="IMG/logo.png" width="500" height="199" alt="Dyka Catering"></a><div><a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#menu">Menu</a><a href="#pesan">Kontak</a></div></nav><img class="banner" src="IMG/banner.jpg" width="1600" height="396" alt="Dyka Catering, layanan catering hemat dan halal: tumpeng dan nasi box"></header>
 <main>
-<section class="biru" id="layanan"><div class="isi"><h2>Layanan Kami<span>Untuk <u>Acara Anda</u></span></h2><div class="rel" id="r1"><article class="kartu"><b>🍱</b><h3>Nasi box</h3><p>Untuk syukuran, pengajian, Jumat Berkah, dan acara keluarga.</p></article><article class="kartu"><b>🥟</b><h3>Snack box</h3><p>Konsumsi rapat dan pelatihan kantor.</p></article><article class="kartu"><b>🍚</b><h3>Tumpeng</h3><p>Pilihan ukuran dan lauk untuk perayaan.</p></article><article class="kartu"><b>🍲</b><h3>Prasmanan</h3><p>Hajatan di rumah tanpa repot di dapur.</p></article><article class="kartu"><b>🎉</b><h3>Aqiqah & khitanan</h3><p>Menu untuk anak-anak dan orang dewasa.</p></article><article class="kartu"><b>🏠</b><h3>Catering harian</h3><p>Untuk keluarga, karyawan, dan anak kos.</p></article></div><div class="panah"><button type="button" data-t="r1" data-a="-1" aria-label="Sebelumnya">‹</button><button type="button" data-t="r1" data-a="1" aria-label="Berikutnya">›</button></div></div></section>
+<section class="biru" id="layanan"><div class="isi"><h2>Layanan Kami<span>Untuk <u>Acara Anda</u></span></h2><div class="rel" id="r1"><article class="kartu"><b>🍱</b><h3>Nasi box</h3><p>Untuk syukuran, pengajian, Jumat Berkah, dan acara keluarga.</p></article><article class="kartu"><b>🥟</b><h3>Snack box</h3><p>Konsumsi rapat dan pelatihan kantor.</p></article><article class="kartu"><b>🍚</b><h3>Tumpeng</h3><p>Pilihan ukuran dan lauk untuk perayaan.</p></article><article class="kartu"><b>🍲</b><h3>Prasmanan</h3><p>Hajatan di rumah tanpa repot di dapur.</p></article><article class="kartu"><b>🎉</b><h3>Aqiqah & khitanan</h3><p>Menu untuk anak-anak dan orang dewasa.</p></article><article class="kartu"><b>🏠</b><h3>Catering harian</h3><p>Untuk keluarga, karyawan, dan anak kos.</p></article></div></div></section>
 <section class="isi tentang" id="tentang"><div class="blob"><img src="IMG/tentang.jpg" alt="Tumpeng dan nasi box Dyka Catering"></div>
 <div><h2>Tentang Kami<span>Hemat dan <u>Halal</u></span></h2><h1>Catering dan nasi box di Tegal &amp; Slawi</h1><p>Dyka Catering menerima pesanan nasi box, nasi kotak, snack, dan tumpeng dengan harga terjangkau.</p><a class="tombol" href="https://wa.me/6281460202400">Pesan lewat WhatsApp</a></div></section>
-<section class="pink" id="menu"><div class="isi"><h2>Menu Pilihan<span>Dari <u>Dapur Kami</u></span></h2><div class="rel" id="r2"><figure class="kartu"><img src="IMG/tumpeng.jpg" alt="Tumpeng" loading="lazy"><figcaption><strong>Tumpeng</strong><a href="https://wa.me/6281460202400">Pesan</a></figcaption></figure><figure class="kartu"><img src="IMG/box.jpg" alt="Nasi box" loading="lazy"><figcaption><strong>Nasi box</strong><a href="https://wa.me/6281460202400">Pesan</a></figcaption></figure><figure class="kartu"><img src="IMG/besek.jpg" alt="Nasi besek" loading="lazy"><figcaption><strong>Nasi besek</strong><a href="https://wa.me/6281460202400">Pesan</a></figcaption></figure></div><div class="panah"><button type="button" data-t="r2" data-a="-1" aria-label="Sebelumnya">‹</button><button type="button" data-t="r2" data-a="1" aria-label="Berikutnya">›</button></div></div></section>
+<section class="pink" id="menu"><div class="isi"><h2>Menu Pilihan<span>Dari <u>Dapur Kami</u></span></h2><div class="rel" id="r2"><figure class="kartu"><img src="IMG/tumpeng.jpg" alt="Tumpeng" loading="lazy"><figcaption><strong>Tumpeng</strong><a href="https://wa.me/6281460202400">Pesan</a></figcaption></figure><figure class="kartu"><img src="IMG/box.jpg" alt="Nasi box" loading="lazy"><figcaption><strong>Nasi box</strong><a href="https://wa.me/6281460202400">Pesan</a></figcaption></figure><figure class="kartu"><img src="IMG/besek.jpg" alt="Nasi besek" loading="lazy"><figcaption><strong>Nasi besek</strong><a href="https://wa.me/6281460202400">Pesan</a></figcaption></figure></div></div></section>
 <section class="isi"><h2>Cara Pesan<span>Mudah dalam <u>Tiga Langkah</u></span></h2><div class="tiga"><article class="kartu"><b>1</b><h3>Kirim rencana acara</h3><p>Tanggal, jumlah porsi, dan alamat pengantaran.</p></article><article class="kartu"><b>2</b><h3>Pilih menu</h3><p>Sesuaikan menu dengan anggaran Anda.</p></article><article class="kartu"><b>3</b><h3>Konfirmasi</h3><p>Sepakati harga dan jadwal dengan admin.</p></article></div></section>
 </main>
 <footer id="pesan"><div class="isi kaki">
@@ -79,7 +75,6 @@ footer .tombol{background:var(--kuning);color:#000}
 <button class="tombol">Kirim ke WhatsApp</button>
 </form></div>
 </div></footer>
-<script>document.querySelectorAll('.panah button').forEach(function(b){b.onclick=function(){document.getElementById(b.dataset.t).scrollBy({left:b.dataset.a*270,behavior:'smooth'})}})</script>
 <script>
 document.getElementById('f').addEventListener('submit',function(e){
   e.preventDefault();
